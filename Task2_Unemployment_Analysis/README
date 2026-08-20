@@ -1,0 +1,169 @@
+Unemployment Analysis with Python
+📌 Project Overview
+
+This project was completed as part of the Oasis Infobyte Data Science Internship (OIBSIP).
+
+The objective of this project is to perform Exploratory Data Analysis (EDA) on unemployment data in India and identify regional and temporal trends, with a particular focus on the impact of the COVID-19 pandemic on unemployment.
+
+🎯 Objective
+
+The main objectives of this project are:
+
+Analyze unemployment trends across different regions of India.
+Study changes in unemployment rates over time.
+Identify regions with high average unemployment rates.
+Compare unemployment trends across selected states.
+Identify the top 10 states with the highest average unemployment rate.
+Analyze the relationship between unemployment, employment, and labour participation.
+Compare unemployment rates before and after the COVID-19 pandemic.
+📊 Dataset
+
+The dataset used in this project contains unemployment statistics for different regions of India.
+
+Dataset File
+Unemployment_Rate_upto_11_2020.csv
+Important Features
+Region – Name of the state or region.
+Date – Date of the recorded unemployment data.
+Frequency – Frequency of data collection.
+Estimated Unemployment Rate (%) – Percentage of unemployed individuals.
+Estimated Employed – Estimated number of employed individuals.
+Estimated Labour Participation Rate (%) – Percentage of the population participating in the labour force.
+Area – Rural or Urban classification.
+🛠️ Technologies Used
+Python
+Pandas
+Matplotlib
+Seaborn
+Jupyter Notebook
+VS Code
+🔍 Exploratory Data Analysis
+
+The following data analysis steps were performed:
+
+Dataset loading
+Dataset shape inspection
+Column inspection
+Data type analysis
+Missing value check
+Date conversion to datetime format
+Descriptive statistical analysis
+📈 Data Analysis and Visualizations
+1. Region-wise Average Unemployment Rate
+
+The average unemployment rate was calculated for different regions to identify geographical differences in unemployment.
+
+A bar chart was created to visualize and compare the unemployment rates across regions.
+
+2. Month-wise Unemployment Trend
+
+The unemployment data was analyzed month by month to understand how unemployment rates changed over time.
+
+A line chart was used to visualize the monthly trend.
+
+3. Time-Series Analysis of Selected States
+
+A time-series analysis was performed for the following states:
+
+Karnataka
+Maharashtra
+Tamil Nadu
+
+The unemployment rates of these states were compared over time using a line chart.
+
+This analysis helps identify differences in unemployment trends and the possible impact of the COVID-19 pandemic across different states.
+
+4. Top 10 States with Highest Average Unemployment Rate
+
+The average unemployment rate for each region was calculated and sorted in descending order.
+
+The top 10 states with the highest average unemployment rates were visualized using a bar chart.
+
+5. Correlation Analysis
+
+A correlation analysis was performed between:
+
+Estimated Unemployment Rate (%)
+Estimated Employed
+Estimated Labour Participation Rate (%)
+
+A heatmap was created to visualize the relationships between these employment indicators.
+
+6. Pre-COVID vs Post-COVID Analysis
+
+The dataset was divided into two periods:
+
+Pre-COVID: Before March 2020
+Post-COVID: March 2020 and after
+
+The average unemployment rate for both periods was calculated and compared using a bar chart.
+
+This analysis helps understand the impact of the COVID-19 pandemic on unemployment in India.
+
+📊 Key Insights
+
+The analysis revealed that unemployment rates varied significantly across different regions and months.
+
+Important observations include:
+
+Different states experienced different levels of unemployment.
+Unemployment trends changed over time.
+The COVID-19 period had a noticeable impact on unemployment patterns.
+Regional differences were observed in employment conditions.
+The correlation analysis helped identify relationships between unemployment, employment, and labour participation.
+📁 Project Structure
+Task2_Unemployment_Analysis/
+│
+├── Rakshita_Task2.ipynb
+├── Unemployment_Rate_upto_11_2020.csv
+└── README.md
+
+You can also add an images folder later for your important charts:
+
+Task2_Unemployment_Analysis/
+│
+├── Rakshita_Task2.ipynb
+├── Unemployment_Rate_upto_11_2020.csv
+├── README.md
+│
+└── images/
+    ├── region_wise_unemployment.png
+    ├── monthly_trend.png
+    ├── state_time_series.png
+    ├── top_10_states.png
+    ├── correlation_heatmap.png
+    └── covid_comparison.png
+▶️ How to Run the Project
+1. Clone the repository
+git clone https://github.com/rakshitashetti32/OIBSIP.git
+2. Open the project folder
+cd OIBSIP/Task2_Unemployment_Analysis
+3. Install the required libraries
+pip install pandas matplotlib seaborn jupyter
+4. Open the notebook
+
+Open:
+
+Rakshita_Task2.ipynb
+
+Run all cells from beginning to end to reproduce the analysis and visualizations.
+
+📚 Dataset Source
+
+The dataset was obtained from Kaggle's Unemployment in India dataset.
+
+👩‍💻 Internship
+
+Organization: Oasis Infobyte
+Program: OIBSIP – Data Science Internship
+Task: Task 2 – Unemployment Analysis with Python
+
+📌 Conclusion
+
+This project demonstrates how Python can be used to analyze unemployment data and identify important regional and temporal patterns.
+
+Exploratory Data Analysis was performed using Pandas, Matplotlib, and Seaborn. Region-wise and month-wise unemployment trends were analyzed, selected states were compared over time, and the states with the highest average unemployment rates were identified.
+
+A correlation analysis was performed to understand the relationship between unemployment, employment, and labour participation. Finally, a pre-COVID and post-COVID comparison was conducted to study the impact of the COVID-19 pandemic on unemployment in India.
+
+Overall, the project provides useful insights into how unemployment patterns varied across regions and changed during the period covered by the dataset.
