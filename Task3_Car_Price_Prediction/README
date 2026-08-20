@@ -1,0 +1,172 @@
+🚗 Car Price Prediction Using Machine Learning
+📌 Project Overview
+
+This project was completed as part of the Oasis Infobyte Data Science Internship (OIBSIP).
+
+The objective of this project is to build machine learning regression models to predict the selling price of used cars based on various features such as manufacturing year, kilometers driven, fuel type, transmission type, seller type, ownership history, and car brand.
+
+🎯 Objective
+
+The main objectives of this project are:
+
+Perform data cleaning and preprocessing.
+Handle missing values and duplicate records.
+Create a Car_Age feature from the manufacturing year.
+Extract the Brand from the car name.
+Perform Exploratory Data Analysis (EDA).
+Analyze the relationship between selling price and different car features.
+Encode categorical variables using One-Hot Encoding.
+Train and compare multiple regression models.
+Evaluate the models using MAE, RMSE, and R² Score.
+Identify the best-performing model.
+Analyze feature importance.
+📊 Dataset
+
+The dataset used for this project is:
+
+car data.csv
+
+The dataset contains information about used cars, including:
+
+Car_Name – Name of the car.
+Year – Manufacturing year.
+Selling_Price – Selling price of the car.
+Present_Price – Current showroom price.
+Kms_Driven – Total kilometers driven.
+Fuel_Type – Type of fuel used.
+Seller_Type – Type of seller.
+Transmission – Manual or Automatic.
+Owner – Number of previous owners.
+🛠️ Technologies Used
+Python
+Pandas
+NumPy
+Matplotlib
+Seaborn
+Scikit-learn
+Jupyter Notebook
+VS Code
+🔍 Data Cleaning and Feature Engineering
+
+The following preprocessing steps were performed:
+
+Checked for missing values.
+Checked for duplicate records.
+Inspected categorical values.
+Created a new feature called Car_Age using the manufacturing year.
+Extracted the Brand from the Car_Name column.
+Removed unnecessary columns for model training.
+Applied One-Hot Encoding to categorical variables.
+📈 Exploratory Data Analysis
+
+The following visualizations were created:
+
+1. Selling Price Distribution
+
+A histogram was used to understand the distribution of used car selling prices.
+
+2. Selling Price vs Fuel Type
+
+A boxplot was used to compare the selling prices of cars based on fuel type.
+
+3. Selling Price vs Car Age
+
+A scatter plot was created to analyze the relationship between the age of a car and its selling price.
+
+4. Correlation Heatmap
+
+A heatmap was created to visualize the correlation between numerical features.
+
+🤖 Machine Learning Models
+
+The dataset was divided into:
+
+80% Training Data
+20% Testing Data
+
+Two regression models were trained.
+
+1. Linear Regression
+
+Linear Regression was used as a baseline model for predicting car selling prices.
+
+2. Random Forest Regressor
+
+Random Forest Regressor was used as an advanced ensemble learning model to improve prediction performance.
+
+📊 Model Performance
+Model	MAE	RMSE	R² Score
+Linear Regression	1.069142	1.654733	0.881134
+Random Forest Regressor	0.614274	0.902891	0.964611
+🏆 Best Performing Model
+
+The Random Forest Regressor was selected as the best-performing model.
+
+It achieved:
+
+MAE: 0.614274
+RMSE: 0.902891
+R² Score: 0.964611
+
+The Random Forest model achieved a higher R² score and lower error values compared to Linear Regression, indicating better predictive performance on the test data.
+
+📊 Feature Importance
+
+Feature importance analysis was performed using the Random Forest Regressor.
+
+The feature importance chart identifies the variables that contribute most to predicting the selling price of a used car.
+
+Features with higher importance have a greater influence on the model's predictions.
+
+📁 Project Structure
+Task3_Car_Price_Prediction/
+│
+├── Rakshita_Task3.ipynb
+├── car data.csv
+├── README.md
+│
+└── images/
+    ├── selling_price_distribution.png
+    ├── fuel_type_boxplot.png
+    ├── car_age_vs_price.png
+    ├── correlation_heatmap.png
+    └── feature_importance.png
+
+You can create the images folder and save screenshots of your important graphs there, similar to Task 1.
+
+▶️ How to Run the Project
+1. Clone the repository
+git clone https://github.com/rakshitashetti32/OIBSIP.git
+2. Navigate to the project folder
+cd OIBSIP/Task3_Car_Price_Prediction
+3. Install required libraries
+pip install pandas numpy matplotlib seaborn scikit-learn jupyter
+4. Open the notebook
+
+Open:
+
+Rakshita_Task3.ipynb
+
+Run all cells from beginning to end.
+
+📚 Dataset Source
+
+The dataset used is the Vehicle Dataset from CarDekho, commonly used for car price prediction and regression analysis.
+
+👩‍💻 Internship
+
+Organization: Oasis Infobyte
+Program: OIBSIP – Data Science Internship
+Task: Task 3 – Car Price Prediction with Machine Learning
+
+📌 Conclusion
+
+This project successfully developed machine learning models to predict used car selling prices.
+
+Data cleaning and feature engineering were performed to prepare the dataset for machine learning. Exploratory Data Analysis helped understand the relationships between selling price and important vehicle characteristics.
+
+Two regression models, Linear Regression and Random Forest Regressor, were trained and evaluated using MAE, RMSE, and R² Score.
+
+Among the models, the Random Forest Regressor performed the best, achieving an R² Score of 0.964611, indicating strong predictive performance on the test dataset.
+
+Feature importance analysis was also performed to identify the most influential variables in predicting used car prices.
